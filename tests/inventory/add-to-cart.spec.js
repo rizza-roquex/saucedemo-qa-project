@@ -17,7 +17,7 @@ test.beforeEach(async ({ page }) => {
         .toHaveText('Products');
 });
 
-test('TC-01 User adds a single item to the cart.', async ({ page }) => {
+test('User adds a single item to the cart.', async ({ page }) => {
     // Create an instance of the ProductsPage class
     const productsPage = new ProductsPage(page);
     
